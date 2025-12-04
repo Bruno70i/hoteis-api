@@ -1,7 +1,24 @@
 const express = require('express');
-const cors = require('cors'); // Importa o cors
-require('./src/cron'); // Inicia o agendador
+const cors = require('cors');
+const { execSync } = require('child_process');
 const fs = require('fs');
+
+// Tenta detectar o Chromium do sistema (Nixpacks/Linux)
+try {
+    console.log('[System] Tentando detectar Chromium...');
+    const chromiumPath = execSync('which chromium').toString().trim();
+    if (chromiumPath && fs.existsSync(chromiumPath)) {
+        process.env.PUPPETEER_EXECUTABLE_PATH = chromiumPath;
+        console.log(`[System] Chromium detectado e configurado em: ${chromiumPath}`);
+    } else {
+        console.log(`[System] Comando 'which chromium' retornou '${chromiumPath}', mas arquivo não existe ou é inválido.`);
+    }
+} catch (e) {
+    console.log('[System] Chromium não detectado no PATH do sistema. O Puppeteer tentará usar a versão bundled (se houver).');
+    console.error(`[System] Erro na detecção: ${e.message}`);
+}
+
+require('./src/cron'); // Inicia o agendador
 const path = require('path');
 const app = express();
 const PORT = process.env.PORT || 4000;
