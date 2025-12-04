@@ -3,140 +3,266 @@
     "source": "Booking",
     "title": "Ubatubambu",
     "price": "R$ 57",
-    "link": "https://www.booking.com/hotel/br/ubatubambu-ubatuba1.pt-br.html?aid=304142&label=gen173nr-10CAQoggJCDnNlYXJjaF91YmF0dWJhSC1YBGggiAEBmAEzuAEXyAEM2AED6AEB-AEBiAIBqAIBuALBpMfJBsACAdICJGZjM2YxZGIzLTZhOTgtNDI0My1iMjlmLTlmNDYwZjExNjJkZtgCAeACAQ&ucfs=1&arphpl=1&checkin=2025-12-04&checkout=2025-12-05&group_adults=2&req_adults=2&no_rooms=1&group_children=0&req_children=0&hpos=1&hapos=1&sr_order=price&srpvid=38a481a054b60536&srepoch=1764872779&all_sr_blocks=1529892801_424532525_2_0_0&highlighted_blocks=1529892801_424532525_2_0_0&matching_block_id=1529892801_424532525_2_0_0&sr_pri_blocks=1529892801_424532525_2_0_0__5670&from=searchresults",
+    "link": "https://www.booking.com/hotel/br/ubatubambu-ubatuba1.pt-br.html?aid=304142&label=gen173nr-10CAQoggJCDnNlYXJjaF91YmF0dWJhSC1YBGggiAEBmAEzuAEXyAEM2AED6AEB-AEBiAIBqAIBuAKX0cfJBsACAdICJDNlYWM4YjYzLTc1OGEtNDNjNC05M2ZlLWQ3ZDBlODZhNTFkMtgCAeACAQ&ucfs=1&arphpl=1&checkin=2025-12-04&checkout=2025-12-05&group_adults=2&req_adults=2&no_rooms=1&group_children=0&req_children=0&hpos=1&hapos=1&sr_order=price&srpvid=d7078ccb9c3d050f&srepoch=1764878493&all_sr_blocks=1529892801_424532525_2_0_0&highlighted_blocks=1529892801_424532525_2_0_0&matching_block_id=1529892801_424532525_2_0_0&sr_pri_blocks=1529892801_424532525_2_0_0__5670&from=searchresults",
     "image": "https://cf.bstatic.com/xdata/images/hotel/square240/779412729.webp?k=8c89b0c88826d5f6bde0392d817d0189696b408f08f1ac28635372fa6e24a95c&o="
+  },
+  {
+    "source": "Airbnb",
+    "title": "Quarto compartilhado ⋅ Ubatuba",
+    "price": "R$70",
+    "link": "https://www.airbnb.com.br/rooms/1359003327495484546?check_in=2025-12-04&check_out=2025-12-05&search_mode=regular_search&source_impression_id=p3_1764878492_P3O8Cy4Lo6MGMmJB&previous_page_section_name=1000&federated_search_id=bb369bc3-ba40-4d2d-80ad-5022314bceb7",
+    "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1359003327495484546/original/09119aa5-bfcc-4010-93f6-f6ef5f671760.jpeg?im_w=720"
   },
   {
     "source": "Booking",
     "title": "Pertinho prahia toninhas",
     "price": "R$ 71",
-    "link": "https://www.booking.com/hotel/br/pertinho-prahia-toninhas.pt-br.html?aid=304142&label=gen173nr-10CAQoggJCDnNlYXJjaF91YmF0dWJhSC1YBGggiAEBmAEzuAEXyAEM2AED6AEB-AEBiAIBqAIBuALBpMfJBsACAdICJGZjM2YxZGIzLTZhOTgtNDI0My1iMjlmLTlmNDYwZjExNjJkZtgCAeACAQ&ucfs=1&arphpl=1&checkin=2025-12-04&checkout=2025-12-05&group_adults=2&req_adults=2&no_rooms=1&group_children=0&req_children=0&hpos=2&hapos=2&sr_order=price&srpvid=38a481a054b60536&srepoch=1764872779&all_sr_blocks=553719501_204527841_2_0_0&highlighted_blocks=553719501_204527841_2_0_0&matching_block_id=553719501_204527841_2_0_0&sr_pri_blocks=553719501_204527841_2_0_0__7110&from=searchresults",
+    "link": "https://www.booking.com/hotel/br/pertinho-prahia-toninhas.pt-br.html?aid=304142&label=gen173nr-10CAQoggJCDnNlYXJjaF91YmF0dWJhSC1YBGggiAEBmAEzuAEXyAEM2AED6AEB-AEBiAIBqAIBuAKX0cfJBsACAdICJDNlYWM4YjYzLTc1OGEtNDNjNC05M2ZlLWQ3ZDBlODZhNTFkMtgCAeACAQ&ucfs=1&arphpl=1&checkin=2025-12-04&checkout=2025-12-05&group_adults=2&req_adults=2&no_rooms=1&group_children=0&req_children=0&hpos=2&hapos=2&sr_order=price&srpvid=d7078ccb9c3d050f&srepoch=1764878493&all_sr_blocks=553719501_204527841_2_0_0&highlighted_blocks=553719501_204527841_2_0_0&matching_block_id=553719501_204527841_2_0_0&sr_pri_blocks=553719501_204527841_2_0_0__7110&from=searchresults",
     "image": "https://cf.bstatic.com/xdata/images/hotel/square240/301107984.webp?k=89b5e43d06c0215e5d9e6e77048450610762e3b08f96d388c6d4af6aea4b47f2&o="
   },
   {
     "source": "Booking",
     "title": "Mare Azzurro Praia do Itagua",
     "price": "R$ 76",
-    "link": "https://www.booking.com/hotel/br/tie-brasil-ubatuba1.pt-br.html?aid=304142&label=gen173nr-10CAQoggJCDnNlYXJjaF91YmF0dWJhSC1YBGggiAEBmAEzuAEXyAEM2AED6AEB-AEBiAIBqAIBuALBpMfJBsACAdICJGZjM2YxZGIzLTZhOTgtNDI0My1iMjlmLTlmNDYwZjExNjJkZtgCAeACAQ&ucfs=1&arphpl=1&checkin=2025-12-04&checkout=2025-12-05&group_adults=2&req_adults=2&no_rooms=1&group_children=0&req_children=0&hpos=3&hapos=3&sr_order=price&srpvid=38a481a054b60536&srepoch=1764872779&all_sr_blocks=1017264904_422752446_2_0_0&highlighted_blocks=1017264904_422752446_2_0_0&matching_block_id=1017264904_422752446_2_0_0&sr_pri_blocks=1017264904_422752446_2_0_0__7565&from=searchresults",
+    "link": "https://www.booking.com/hotel/br/tie-brasil-ubatuba1.pt-br.html?aid=304142&label=gen173nr-10CAQoggJCDnNlYXJjaF91YmF0dWJhSC1YBGggiAEBmAEzuAEXyAEM2AED6AEB-AEBiAIBqAIBuAKX0cfJBsACAdICJDNlYWM4YjYzLTc1OGEtNDNjNC05M2ZlLWQ3ZDBlODZhNTFkMtgCAeACAQ&ucfs=1&arphpl=1&checkin=2025-12-04&checkout=2025-12-05&group_adults=2&req_adults=2&no_rooms=1&group_children=0&req_children=0&hpos=3&hapos=3&sr_order=price&srpvid=d7078ccb9c3d050f&srepoch=1764878493&all_sr_blocks=1017264904_422752446_2_0_0&highlighted_blocks=1017264904_422752446_2_0_0&matching_block_id=1017264904_422752446_2_0_0&sr_pri_blocks=1017264904_422752446_2_0_0__7565&from=searchresults",
     "image": "https://cf.bstatic.com/xdata/images/hotel/square240/513825780.webp?k=23ca4644e00068677378b8fd124b02f7ac6494d92a59b40945d53c095bd5030b&o="
   },
   {
     "source": "Booking",
     "title": "Suites Familia Otaviano",
-    "price": "R$ 77",
-    "link": "https://www.booking.com/hotel/br/suites-bangalo-familia-otaviano.pt-br.html?aid=304142&label=gen173nr-10CAQoggJCDnNlYXJjaF91YmF0dWJhSC1YBGggiAEBmAEzuAEXyAEM2AED6AEB-AEBiAIBqAIBuALBpMfJBsACAdICJGZjM2YxZGIzLTZhOTgtNDI0My1iMjlmLTlmNDYwZjExNjJkZtgCAeACAQ&ucfs=1&arphpl=1&checkin=2025-12-04&checkout=2025-12-05&group_adults=2&req_adults=2&no_rooms=1&group_children=0&req_children=0&hpos=4&hapos=4&sr_order=price&srpvid=38a481a054b60536&srepoch=1764872779&all_sr_blocks=792801402_389292100_2_0_0&highlighted_blocks=792801402_389292100_2_0_0&matching_block_id=792801402_389292100_2_0_0&sr_pri_blocks=792801402_389292100_2_0_0__7695&from=searchresults",
+    "price": "R$ 81",
+    "link": "https://www.booking.com/hotel/br/suites-bangalo-familia-otaviano.pt-br.html?aid=304142&label=gen173nr-10CAQoggJCDnNlYXJjaF91YmF0dWJhSC1YBGggiAEBmAEzuAEXyAEM2AED6AEB-AEBiAIBqAIBuAKX0cfJBsACAdICJDNlYWM4YjYzLTc1OGEtNDNjNC05M2ZlLWQ3ZDBlODZhNTFkMtgCAeACAQ&ucfs=1&arphpl=1&checkin=2025-12-04&checkout=2025-12-05&group_adults=2&req_adults=2&no_rooms=1&group_children=0&req_children=0&hpos=4&hapos=4&sr_order=price&srpvid=d7078ccb9c3d050f&srepoch=1764878493&all_sr_blocks=792801402_389292100_2_0_0&highlighted_blocks=792801402_389292100_2_0_0&matching_block_id=792801402_389292100_2_0_0&sr_pri_blocks=792801402_389292100_2_0_0__8100&from=searchresults",
     "image": "https://cf.bstatic.com/xdata/images/hotel/square240/652220768.webp?k=016679934ccdde9928e04b53331434725832542c42403baebd80287f9bd37cb5&o="
   },
   {
-    "source": "Booking",
-    "title": "Ubatuba Praia Das Toninhas - Salema 16B",
-    "price": "R$ 80",
-    "link": "https://www.booking.com/hotel/br/ubatuba-praia-das-toninhas-salema-16b.pt-br.html?aid=304142&label=gen173nr-10CAQoggJCDnNlYXJjaF91YmF0dWJhSC1YBGggiAEBmAEzuAEXyAEM2AED6AEB-AEBiAIBqAIBuALBpMfJBsACAdICJGZjM2YxZGIzLTZhOTgtNDI0My1iMjlmLTlmNDYwZjExNjJkZtgCAeACAQ&ucfs=1&arphpl=1&checkin=2025-12-04&checkout=2025-12-05&group_adults=2&req_adults=2&no_rooms=1&group_children=0&req_children=0&hpos=5&hapos=5&sr_order=price&srpvid=38a481a054b60536&srepoch=1764872779&all_sr_blocks=1255892101_401858137_2_0_0&highlighted_blocks=1255892101_401858137_2_0_0&matching_block_id=1255892101_401858137_2_0_0&sr_pri_blocks=1255892101_401858137_2_0_0__8000&from=searchresults",
-    "image": "https://cf.bstatic.com/xdata/images/hotel/square240/768395740.webp?k=c06a4b51c69ca270b5ead54ef127e38f2cc375d046631db7ea5081c316ac05d3&o="
-  },
-  {
-    "source": "Booking",
-    "title": "Praia das Toninhas - Salema 15B",
-    "price": "R$ 80",
-    "link": "https://www.booking.com/hotel/br/praia-das-toninhas-salema-15b.pt-br.html?aid=304142&label=gen173nr-10CAQoggJCDnNlYXJjaF91YmF0dWJhSC1YBGggiAEBmAEzuAEXyAEM2AED6AEB-AEBiAIBqAIBuALBpMfJBsACAdICJGZjM2YxZGIzLTZhOTgtNDI0My1iMjlmLTlmNDYwZjExNjJkZtgCAeACAQ&ucfs=1&arphpl=1&checkin=2025-12-04&checkout=2025-12-05&group_adults=2&req_adults=2&no_rooms=1&group_children=0&req_children=0&hpos=6&hapos=6&sr_order=price&srpvid=38a481a054b60536&srepoch=1764872779&all_sr_blocks=1312881001_408742866_2_0_0&highlighted_blocks=1312881001_408742866_2_0_0&matching_block_id=1312881001_408742866_2_0_0&sr_pri_blocks=1312881001_408742866_2_0_0__8000&from=searchresults",
-    "image": "https://cf.bstatic.com/xdata/images/hotel/square240/665069203.webp?k=76e5e21b20cfb30ad49eccdac84ee48a01b536765ad31bba9047f0f2f835ae4a&o="
+    "source": "Airbnb",
+    "title": "Quarto compartilhado ⋅ Ubatuba",
+    "price": "R$82",
+    "link": "https://www.airbnb.com.br/rooms/973818270938903517?check_in=2025-12-04&check_out=2025-12-05&search_mode=regular_search&source_impression_id=p3_1764878492_P31-jIYpxXdosfJW&previous_page_section_name=1000&federated_search_id=bb369bc3-ba40-4d2d-80ad-5022314bceb7",
+    "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6OTczODE4MjcwOTM4OTAzNTE3/original/fe938eb6-2b91-480c-94f1-fb83ed63eff8.png?im_w=720"
   },
   {
     "source": "Booking",
     "title": "Hostel da Mata",
     "price": "R$ 88",
-    "link": "https://www.booking.com/hotel/br/hostel-da-mata-ubatuba.pt-br.html?aid=304142&label=gen173nr-10CAQoggJCDnNlYXJjaF91YmF0dWJhSC1YBGggiAEBmAEzuAEXyAEM2AED6AEB-AEBiAIBqAIBuALBpMfJBsACAdICJGZjM2YxZGIzLTZhOTgtNDI0My1iMjlmLTlmNDYwZjExNjJkZtgCAeACAQ&ucfs=1&arphpl=1&checkin=2025-12-04&checkout=2025-12-05&group_adults=2&req_adults=2&no_rooms=1&group_children=0&req_children=0&hpos=7&hapos=7&sr_order=price&srpvid=38a481a054b60536&srepoch=1764872779&all_sr_blocks=1349657903_407310876_1_0_0%2C1349657905_407310876_1_0_0&highlighted_blocks=1349657903_407310876_1_0_0%2C1349657905_407310876_1_0_0&matching_block_id=1349657903_407310876_1_0_0&sr_pri_blocks=1349657903_407310876_1_0_0__4400%2C1349657905_407310876_1_0_0__4400&from=searchresults",
+    "link": "https://www.booking.com/hotel/br/hostel-da-mata-ubatuba.pt-br.html?aid=304142&label=gen173nr-10CAQoggJCDnNlYXJjaF91YmF0dWJhSC1YBGggiAEBmAEzuAEXyAEM2AED6AEB-AEBiAIBqAIBuAKX0cfJBsACAdICJDNlYWM4YjYzLTc1OGEtNDNjNC05M2ZlLWQ3ZDBlODZhNTFkMtgCAeACAQ&ucfs=1&arphpl=1&checkin=2025-12-04&checkout=2025-12-05&group_adults=2&req_adults=2&no_rooms=1&group_children=0&req_children=0&hpos=5&hapos=5&sr_order=price&srpvid=d7078ccb9c3d050f&srepoch=1764878493&all_sr_blocks=1349657903_407310876_1_0_0%2C1349657905_407310876_1_0_0&highlighted_blocks=1349657903_407310876_1_0_0%2C1349657905_407310876_1_0_0&matching_block_id=1349657903_407310876_1_0_0&sr_pri_blocks=1349657903_407310876_1_0_0__4400%2C1349657905_407310876_1_0_0__4400&from=searchresults",
     "image": "https://cf.bstatic.com/xdata/images/hotel/square240/641301414.webp?k=e217c563b1ebf2987fb6c19fae3f37feaf9f3912b3ef9b6c149248db97d07962&o="
+  },
+  {
+    "source": "Airbnb",
+    "title": "Pousada · Ubatuba",
+    "price": "R$90",
+    "link": "https://www.airbnb.com.br/rooms/1238561863195981840?check_in=2025-12-04&check_out=2025-12-05&search_mode=regular_search&photo_id=2348367235&source_impression_id=p3_1764878492_P34P_deziyRyQMDu&previous_page_section_name=1000&federated_search_id=bb369bc3-ba40-4d2d-80ad-5022314bceb7",
+    "image": "https://a0.muscache.com/im/pictures/BnbProperty/BnbProperty-1516536548537579145/original/5c09a8f5-05d3-4dea-bd88-960ab3be21a6.jpeg?im_w=720"
   },
   {
     "source": "Booking",
     "title": "Pousada Lagoinha",
     "price": "R$ 90",
-    "link": "https://www.booking.com/hotel/br/pousada-lagoinha.pt-br.html?aid=304142&label=gen173nr-10CAQoggJCDnNlYXJjaF91YmF0dWJhSC1YBGggiAEBmAEzuAEXyAEM2AED6AEB-AEBiAIBqAIBuALBpMfJBsACAdICJGZjM2YxZGIzLTZhOTgtNDI0My1iMjlmLTlmNDYwZjExNjJkZtgCAeACAQ&ucfs=1&arphpl=1&checkin=2025-12-04&checkout=2025-12-05&group_adults=2&req_adults=2&no_rooms=1&group_children=0&req_children=0&hpos=8&hapos=8&sr_order=price&srpvid=38a481a054b60536&srepoch=1764872779&all_sr_blocks=1100756701_382916643_4_0_0&highlighted_blocks=1100756701_382916643_4_0_0&matching_block_id=1100756701_382916643_4_0_0&sr_pri_blocks=1100756701_382916643_4_0_0__9000&from=searchresults",
+    "link": "https://www.booking.com/hotel/br/pousada-lagoinha.pt-br.html?aid=304142&label=gen173nr-10CAQoggJCDnNlYXJjaF91YmF0dWJhSC1YBGggiAEBmAEzuAEXyAEM2AED6AEB-AEBiAIBqAIBuAKX0cfJBsACAdICJDNlYWM4YjYzLTc1OGEtNDNjNC05M2ZlLWQ3ZDBlODZhNTFkMtgCAeACAQ&ucfs=1&arphpl=1&checkin=2025-12-04&checkout=2025-12-05&group_adults=2&req_adults=2&no_rooms=1&group_children=0&req_children=0&hpos=6&hapos=6&sr_order=price&srpvid=d7078ccb9c3d050f&srepoch=1764878493&all_sr_blocks=1100756701_382916643_4_0_0&highlighted_blocks=1100756701_382916643_4_0_0&matching_block_id=1100756701_382916643_4_0_0&sr_pri_blocks=1100756701_382916643_4_0_0__9000&from=searchresults",
     "image": "https://cf.bstatic.com/xdata/images/hotel/square240/503228866.webp?k=b22a758d0c1a99d90d3250013ff8c9c6029b4ae9a96a4d1016d8a1a6dfb1f261&o="
+  },
+  {
+    "source": "Airbnb",
+    "title": "Quarto · Ubatuba",
+    "price": "R$95",
+    "link": "https://www.airbnb.com.br/rooms/1364086194209257543?check_in=2025-12-04&check_out=2025-12-05&search_mode=regular_search&category_tag=Tag%3A8678&photo_id=2095963735&source_impression_id=p3_1764878492_P31nFUQd6ZIFTmXm&previous_page_section_name=1000&federated_search_id=bb369bc3-ba40-4d2d-80ad-5022314bceb7",
+    "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1364086194209257543/original/7550840c-a62d-4040-aef0-8fbe47c83df3.jpeg?im_w=720"
   },
   {
     "source": "Booking",
     "title": "Casa da Si Hostel",
     "price": "R$ 100",
-    "link": "https://www.booking.com/hotel/br/cristal-wave.pt-br.html?aid=304142&label=gen173nr-10CAQoggJCDnNlYXJjaF91YmF0dWJhSC1YBGggiAEBmAEzuAEXyAEM2AED6AEB-AEBiAIBqAIBuALBpMfJBsACAdICJGZjM2YxZGIzLTZhOTgtNDI0My1iMjlmLTlmNDYwZjExNjJkZtgCAeACAQ&ucfs=1&arphpl=1&checkin=2025-12-04&checkout=2025-12-05&group_adults=2&req_adults=2&no_rooms=1&group_children=0&req_children=0&hpos=9&hapos=9&sr_order=price&srpvid=38a481a054b60536&srepoch=1764872779&all_sr_blocks=714590002_364910745_1_0_0%2C714590002_364910745_1_0_0&highlighted_blocks=714590002_364910745_1_0_0%2C714590002_364910745_1_0_0&matching_block_id=714590002_364910745_1_0_0&sr_pri_blocks=714590002_364910745_1_0_0__5000%2C714590002_364910745_1_0_0__5000&from=searchresults",
+    "link": "https://www.booking.com/hotel/br/cristal-wave.pt-br.html?aid=304142&label=gen173nr-10CAQoggJCDnNlYXJjaF91YmF0dWJhSC1YBGggiAEBmAEzuAEXyAEM2AED6AEB-AEBiAIBqAIBuAKX0cfJBsACAdICJDNlYWM4YjYzLTc1OGEtNDNjNC05M2ZlLWQ3ZDBlODZhNTFkMtgCAeACAQ&ucfs=1&arphpl=1&checkin=2025-12-04&checkout=2025-12-05&group_adults=2&req_adults=2&no_rooms=1&group_children=0&req_children=0&hpos=7&hapos=7&sr_order=price&srpvid=d7078ccb9c3d050f&srepoch=1764878493&all_sr_blocks=714590002_364910745_1_0_0%2C714590002_364910745_1_0_0&highlighted_blocks=714590002_364910745_1_0_0%2C714590002_364910745_1_0_0&matching_block_id=714590002_364910745_1_0_0&sr_pri_blocks=714590002_364910745_1_0_0__5000%2C714590002_364910745_1_0_0__5000&from=searchresults",
     "image": "https://cf.bstatic.com/xdata/images/hotel/square240/307677459.webp?k=9a78b56954413a83da9ac00d56e3ce4570e27738c9b63d1df5375337b6684826&o="
+  },
+  {
+    "source": "Airbnb",
+    "title": "Quarto compartilhado ⋅ Ubatuba",
+    "price": "R$104",
+    "link": "https://www.airbnb.com.br/rooms/1436408346605741065?check_in=2025-12-04&check_out=2025-12-05&search_mode=regular_search&source_impression_id=p3_1764878492_P3JkPH_JeM2tfDc9&previous_page_section_name=1000&federated_search_id=bb369bc3-ba40-4d2d-80ad-5022314bceb7",
+    "image": "https://a0.muscache.com/pictures/airbnb-platform-assets/AirbnbPlatformAssets-email-dls-icons/original/c3c390ab-d1ab-4627-9cd7-608ac53b171e.png"
   },
   {
     "source": "Booking",
     "title": "Recanto Vizinho do Mar",
     "price": "R$ 111",
-    "link": "https://www.booking.com/hotel/br/recanto-vizinho-do-mar.pt-br.html?aid=304142&label=gen173nr-10CAQoggJCDnNlYXJjaF91YmF0dWJhSC1YBGggiAEBmAEzuAEXyAEM2AED6AEB-AEBiAIBqAIBuALBpMfJBsACAdICJGZjM2YxZGIzLTZhOTgtNDI0My1iMjlmLTlmNDYwZjExNjJkZtgCAeACAQ&ucfs=1&arphpl=1&checkin=2025-12-04&checkout=2025-12-05&group_adults=2&req_adults=2&no_rooms=1&group_children=0&req_children=0&hpos=10&hapos=10&sr_order=price&srpvid=38a481a054b60536&srepoch=1764872779&all_sr_blocks=112523104_415122448_2_0_0&highlighted_blocks=112523104_415122448_2_0_0&matching_block_id=112523104_415122448_2_0_0&sr_pri_blocks=112523104_415122448_2_0_0__11115&from=searchresults",
+    "link": "https://www.booking.com/hotel/br/recanto-vizinho-do-mar.pt-br.html?aid=304142&label=gen173nr-10CAQoggJCDnNlYXJjaF91YmF0dWJhSC1YBGggiAEBmAEzuAEXyAEM2AED6AEB-AEBiAIBqAIBuAKX0cfJBsACAdICJDNlYWM4YjYzLTc1OGEtNDNjNC05M2ZlLWQ3ZDBlODZhNTFkMtgCAeACAQ&ucfs=1&arphpl=1&checkin=2025-12-04&checkout=2025-12-05&group_adults=2&req_adults=2&no_rooms=1&group_children=0&req_children=0&hpos=8&hapos=8&sr_order=price&srpvid=d7078ccb9c3d050f&srepoch=1764878493&all_sr_blocks=112523104_415122448_2_0_0&highlighted_blocks=112523104_415122448_2_0_0&matching_block_id=112523104_415122448_2_0_0&sr_pri_blocks=112523104_415122448_2_0_0__11115&from=searchresults",
     "image": "https://cf.bstatic.com/xdata/images/hotel/square240/482330174.webp?k=5f9450c23e0793847457b6074846cb4bc16b5093521f490a7f4def27bd3ce155&o="
   },
   {
     "source": "Booking",
     "title": "Suites do Rafa Ubatuba",
     "price": "R$ 115",
-    "link": "https://www.booking.com/hotel/br/suite-vermelha.pt-br.html?aid=304142&label=gen173nr-10CAQoggJCDnNlYXJjaF91YmF0dWJhSC1YBGggiAEBmAEzuAEXyAEM2AED6AEB-AEBiAIBqAIBuALBpMfJBsACAdICJGZjM2YxZGIzLTZhOTgtNDI0My1iMjlmLTlmNDYwZjExNjJkZtgCAeACAQ&ucfs=1&arphpl=1&checkin=2025-12-04&checkout=2025-12-05&group_adults=2&req_adults=2&no_rooms=1&group_children=0&req_children=0&hpos=11&hapos=11&sr_order=price&srpvid=38a481a054b60536&srepoch=1764872779&all_sr_blocks=677581705_276533115_0_0_0&highlighted_blocks=677581705_276533115_0_0_0&matching_block_id=677581705_276533115_0_0_0&sr_pri_blocks=677581705_276533115_0_0_0__11500&from=searchresults",
+    "link": "https://www.booking.com/hotel/br/suite-vermelha.pt-br.html?aid=304142&label=gen173nr-10CAQoggJCDnNlYXJjaF91YmF0dWJhSC1YBGggiAEBmAEzuAEXyAEM2AED6AEB-AEBiAIBqAIBuAKX0cfJBsACAdICJDNlYWM4YjYzLTc1OGEtNDNjNC05M2ZlLWQ3ZDBlODZhNTFkMtgCAeACAQ&ucfs=1&arphpl=1&checkin=2025-12-04&checkout=2025-12-05&group_adults=2&req_adults=2&no_rooms=1&group_children=0&req_children=0&hpos=9&hapos=9&sr_order=price&srpvid=d7078ccb9c3d050f&srepoch=1764878493&all_sr_blocks=677581705_276533115_0_0_0&highlighted_blocks=677581705_276533115_0_0_0&matching_block_id=677581705_276533115_0_0_0&sr_pri_blocks=677581705_276533115_0_0_0__11500&from=searchresults",
     "image": "https://cf.bstatic.com/xdata/images/hotel/square240/552072227.webp?k=67da57485e945bc8a1c084a9e9ebc3b3701973f16e567e5713370efdd488f292&o="
   },
   {
     "source": "Booking",
     "title": "Moriá Flats",
     "price": "R$ 119",
-    "link": "https://www.booking.com/hotel/br/marlin-da-lagoa-azul-ubatuba.pt-br.html?aid=304142&label=gen173nr-10CAQoggJCDnNlYXJjaF91YmF0dWJhSC1YBGggiAEBmAEzuAEXyAEM2AED6AEB-AEBiAIBqAIBuALBpMfJBsACAdICJGZjM2YxZGIzLTZhOTgtNDI0My1iMjlmLTlmNDYwZjExNjJkZtgCAeACAQ&ucfs=1&arphpl=1&checkin=2025-12-04&checkout=2025-12-05&group_adults=2&req_adults=2&no_rooms=1&group_children=0&req_children=0&hpos=12&hapos=12&sr_order=price&srpvid=38a481a054b60536&srepoch=1764872779&all_sr_blocks=573955806_246554785_3_0_0&highlighted_blocks=573955806_246554785_3_0_0&matching_block_id=573955806_246554785_3_0_0&sr_pri_blocks=573955806_246554785_3_0_0__11900&from=searchresults",
+    "link": "https://www.booking.com/hotel/br/marlin-da-lagoa-azul-ubatuba.pt-br.html?aid=304142&label=gen173nr-10CAQoggJCDnNlYXJjaF91YmF0dWJhSC1YBGggiAEBmAEzuAEXyAEM2AED6AEB-AEBiAIBqAIBuAKX0cfJBsACAdICJDNlYWM4YjYzLTc1OGEtNDNjNC05M2ZlLWQ3ZDBlODZhNTFkMtgCAeACAQ&ucfs=1&arphpl=1&checkin=2025-12-04&checkout=2025-12-05&group_adults=2&req_adults=2&no_rooms=1&group_children=0&req_children=0&hpos=10&hapos=10&sr_order=price&srpvid=d7078ccb9c3d050f&srepoch=1764878493&all_sr_blocks=573955806_246554785_3_0_0&highlighted_blocks=573955806_246554785_3_0_0&matching_block_id=573955806_246554785_3_0_0&sr_pri_blocks=573955806_246554785_3_0_0__11900&from=searchresults",
     "image": "https://cf.bstatic.com/xdata/images/hotel/square240/347506462.webp?k=2f8287575469bf4d1ee53a9f1809e3e1b0069c948dd3b396b24d0524947b46da&o="
   },
   {
     "source": "Booking",
     "title": "Cosmopolitans Hostel",
     "price": "R$ 120",
-    "link": "https://www.booking.com/hotel/br/cosmopolitans-hostel-ubatuba.pt-br.html?aid=304142&label=gen173nr-10CAQoggJCDnNlYXJjaF91YmF0dWJhSC1YBGggiAEBmAEzuAEXyAEM2AED6AEB-AEBiAIBqAIBuALBpMfJBsACAdICJGZjM2YxZGIzLTZhOTgtNDI0My1iMjlmLTlmNDYwZjExNjJkZtgCAeACAQ&ucfs=1&arphpl=1&checkin=2025-12-04&checkout=2025-12-05&group_adults=2&req_adults=2&no_rooms=1&group_children=0&req_children=0&hpos=13&hapos=13&sr_order=price&srpvid=38a481a054b60536&srepoch=1764872779&all_sr_blocks=1295285602_406899074_0_0_0%2C1295285602_406899074_0_0_0&highlighted_blocks=1295285602_406899074_0_0_0%2C1295285602_406899074_0_0_0&matching_block_id=1295285602_406899074_0_0_0&sr_pri_blocks=1295285602_406899074_0_0_0__5980%2C1295285602_406899074_0_0_0__5980&from=searchresults",
+    "link": "https://www.booking.com/hotel/br/cosmopolitans-hostel-ubatuba.pt-br.html?aid=304142&label=gen173nr-10CAQoggJCDnNlYXJjaF91YmF0dWJhSC1YBGggiAEBmAEzuAEXyAEM2AED6AEB-AEBiAIBqAIBuAKX0cfJBsACAdICJDNlYWM4YjYzLTc1OGEtNDNjNC05M2ZlLWQ3ZDBlODZhNTFkMtgCAeACAQ&ucfs=1&arphpl=1&checkin=2025-12-04&checkout=2025-12-05&group_adults=2&req_adults=2&no_rooms=1&group_children=0&req_children=0&hpos=11&hapos=11&sr_order=price&srpvid=d7078ccb9c3d050f&srepoch=1764878493&all_sr_blocks=1295285602_406899074_0_0_0%2C1295285602_406899074_0_0_0&highlighted_blocks=1295285602_406899074_0_0_0%2C1295285602_406899074_0_0_0&matching_block_id=1295285602_406899074_0_0_0&sr_pri_blocks=1295285602_406899074_0_0_0__5980%2C1295285602_406899074_0_0_0__5980&from=searchresults",
     "image": "https://cf.bstatic.com/xdata/images/hotel/square240/712788933.webp?k=fad00752726076df3f90d7228528e203b121f87dfba14458668c66788a41775c&o="
   },
   {
     "source": "Booking",
     "title": "Belo Suítes",
     "price": "R$ 120",
-    "link": "https://www.booking.com/hotel/br/ubatuba-suites-e-kitnet.pt-br.html?aid=304142&label=gen173nr-10CAQoggJCDnNlYXJjaF91YmF0dWJhSC1YBGggiAEBmAEzuAEXyAEM2AED6AEB-AEBiAIBqAIBuALBpMfJBsACAdICJGZjM2YxZGIzLTZhOTgtNDI0My1iMjlmLTlmNDYwZjExNjJkZtgCAeACAQ&ucfs=1&arphpl=1&checkin=2025-12-04&checkout=2025-12-05&group_adults=2&req_adults=2&no_rooms=1&group_children=0&req_children=0&hpos=14&hapos=14&sr_order=price&srpvid=38a481a054b60536&srepoch=1764872779&all_sr_blocks=440840001_342376050_2_0_0&highlighted_blocks=440840001_342376050_2_0_0&matching_block_id=440840001_342376050_2_0_0&sr_pri_blocks=440840001_342376050_2_0_0__12000&from=searchresults",
+    "link": "https://www.booking.com/hotel/br/ubatuba-suites-e-kitnet.pt-br.html?aid=304142&label=gen173nr-10CAQoggJCDnNlYXJjaF91YmF0dWJhSC1YBGggiAEBmAEzuAEXyAEM2AED6AEB-AEBiAIBqAIBuAKX0cfJBsACAdICJDNlYWM4YjYzLTc1OGEtNDNjNC05M2ZlLWQ3ZDBlODZhNTFkMtgCAeACAQ&ucfs=1&arphpl=1&checkin=2025-12-04&checkout=2025-12-05&group_adults=2&req_adults=2&no_rooms=1&group_children=0&req_children=0&hpos=12&hapos=12&sr_order=price&srpvid=d7078ccb9c3d050f&srepoch=1764878493&all_sr_blocks=440840001_342376050_2_0_0&highlighted_blocks=440840001_342376050_2_0_0&matching_block_id=440840001_342376050_2_0_0&sr_pri_blocks=440840001_342376050_2_0_0__12000&from=searchresults",
     "image": "https://cf.bstatic.com/xdata/images/hotel/square240/246658489.webp?k=5f2b261e52d89bed9699278586be446140a723dbdebbcd17d37da9ff2aa3941a&o="
   },
   {
     "source": "Booking",
     "title": "Flats Bem Te Vi - Praia Grande",
     "price": "R$ 120",
-    "link": "https://www.booking.com/hotel/br/flats-bem-te-vi-praia-grande.pt-br.html?aid=304142&label=gen173nr-10CAQoggJCDnNlYXJjaF91YmF0dWJhSC1YBGggiAEBmAEzuAEXyAEM2AED6AEB-AEBiAIBqAIBuALBpMfJBsACAdICJGZjM2YxZGIzLTZhOTgtNDI0My1iMjlmLTlmNDYwZjExNjJkZtgCAeACAQ&ucfs=1&arphpl=1&checkin=2025-12-04&checkout=2025-12-05&group_adults=2&req_adults=2&no_rooms=1&group_children=0&req_children=0&hpos=15&hapos=15&sr_order=price&srpvid=38a481a054b60536&srepoch=1764872779&all_sr_blocks=1190263204_401470772_2_0_0&highlighted_blocks=1190263204_401470772_2_0_0&matching_block_id=1190263204_401470772_2_0_0&sr_pri_blocks=1190263204_401470772_2_0_0__12000&from=searchresults",
+    "link": "https://www.booking.com/hotel/br/flats-bem-te-vi-praia-grande.pt-br.html?aid=304142&label=gen173nr-10CAQoggJCDnNlYXJjaF91YmF0dWJhSC1YBGggiAEBmAEzuAEXyAEM2AED6AEB-AEBiAIBqAIBuAKX0cfJBsACAdICJDNlYWM4YjYzLTc1OGEtNDNjNC05M2ZlLWQ3ZDBlODZhNTFkMtgCAeACAQ&ucfs=1&arphpl=1&checkin=2025-12-04&checkout=2025-12-05&group_adults=2&req_adults=2&no_rooms=1&group_children=0&req_children=0&hpos=13&hapos=13&sr_order=price&srpvid=d7078ccb9c3d050f&srepoch=1764878493&all_sr_blocks=1190263204_401470772_2_0_0&highlighted_blocks=1190263204_401470772_2_0_0&matching_block_id=1190263204_401470772_2_0_0&sr_pri_blocks=1190263204_401470772_2_0_0__12000&from=searchresults",
     "image": "https://cf.bstatic.com/xdata/images/hotel/square240/568069631.webp?k=085ebe8ddab896291ffadfcff87d116ba90393928a3db008da0517c67ed0662c&o="
-  },
-  {
-    "source": "Booking",
-    "title": "Efferus Hostel",
-    "price": "R$ 123",
-    "link": "https://www.booking.com/hotel/br/efferus-hostel.pt-br.html?aid=304142&label=gen173nr-10CAQoggJCDnNlYXJjaF91YmF0dWJhSC1YBGggiAEBmAEzuAEXyAEM2AED6AEB-AEBiAIBqAIBuALBpMfJBsACAdICJGZjM2YxZGIzLTZhOTgtNDI0My1iMjlmLTlmNDYwZjExNjJkZtgCAeACAQ&ucfs=1&arphpl=1&checkin=2025-12-04&checkout=2025-12-05&group_adults=2&req_adults=2&no_rooms=1&group_children=0&req_children=0&hpos=16&hapos=16&sr_order=price&srpvid=38a481a054b60536&srepoch=1764872779&all_sr_blocks=681260406_278120731_0_0_0&highlighted_blocks=681260406_278120731_0_0_0&matching_block_id=681260406_278120731_0_0_0&sr_pri_blocks=681260406_278120731_0_0_0__12283&from=searchresults",
-    "image": "https://cf.bstatic.com/xdata/images/hotel/square240/530915887.webp?k=35a7f6e12c519d887ad28a5e95f07e2ce5c8ed08976213507de1390345039819&o="
   },
   {
     "source": "Booking",
     "title": "De Bem K Vida",
     "price": "R$ 124",
-    "link": "https://www.booking.com/hotel/br/pousada-de-bem-k-vida-ubatuba1.pt-br.html?aid=304142&label=gen173nr-10CAQoggJCDnNlYXJjaF91YmF0dWJhSC1YBGggiAEBmAEzuAEXyAEM2AED6AEB-AEBiAIBqAIBuALBpMfJBsACAdICJGZjM2YxZGIzLTZhOTgtNDI0My1iMjlmLTlmNDYwZjExNjJkZtgCAeACAQ&ucfs=1&arphpl=1&checkin=2025-12-04&checkout=2025-12-05&group_adults=2&req_adults=2&no_rooms=1&group_children=0&req_children=0&hpos=17&hapos=17&sr_order=price&srpvid=38a481a054b60536&srepoch=1764872779&all_sr_blocks=853848707_415122496_2_0_0&highlighted_blocks=853848707_415122496_2_0_0&matching_block_id=853848707_415122496_2_0_0&sr_pri_blocks=853848707_415122496_2_0_0__12350&from=searchresults",
+    "link": "https://www.booking.com/hotel/br/pousada-de-bem-k-vida-ubatuba1.pt-br.html?aid=304142&label=gen173nr-10CAQoggJCDnNlYXJjaF91YmF0dWJhSC1YBGggiAEBmAEzuAEXyAEM2AED6AEB-AEBiAIBqAIBuAKX0cfJBsACAdICJDNlYWM4YjYzLTc1OGEtNDNjNC05M2ZlLWQ3ZDBlODZhNTFkMtgCAeACAQ&ucfs=1&arphpl=1&checkin=2025-12-04&checkout=2025-12-05&group_adults=2&req_adults=2&no_rooms=1&group_children=0&req_children=0&hpos=14&hapos=14&sr_order=price&srpvid=d7078ccb9c3d050f&srepoch=1764878493&all_sr_blocks=853848707_415122496_2_0_0&highlighted_blocks=853848707_415122496_2_0_0&matching_block_id=853848707_415122496_2_0_0&sr_pri_blocks=853848707_415122496_2_0_0__12350&from=searchresults",
     "image": "https://cf.bstatic.com/xdata/images/hotel/square240/386371827.webp?k=45c9ccdd1591266f165cac357584976621c7071d568ec9a977fcebc605ac1744&o="
   },
   {
     "source": "Booking",
     "title": "Condomínio Maranduba Ville II",
     "price": "R$ 130",
-    "link": "https://www.booking.com/hotel/br/condominio-maranduba-ville-ii.pt-br.html?aid=304142&label=gen173nr-10CAQoggJCDnNlYXJjaF91YmF0dWJhSC1YBGggiAEBmAEzuAEXyAEM2AED6AEB-AEBiAIBqAIBuALBpMfJBsACAdICJGZjM2YxZGIzLTZhOTgtNDI0My1iMjlmLTlmNDYwZjExNjJkZtgCAeACAQ&ucfs=1&arphpl=1&checkin=2025-12-04&checkout=2025-12-05&group_adults=2&req_adults=2&no_rooms=1&group_children=0&req_children=0&hpos=18&hapos=18&sr_order=price&srpvid=38a481a054b60536&srepoch=1764872779&all_sr_blocks=1025943312_405451811_0_0_0&highlighted_blocks=1025943312_405451811_0_0_0&matching_block_id=1025943312_405451811_0_0_0&sr_pri_blocks=1025943312_405451811_0_0_0__13000&from=searchresults",
+    "link": "https://www.booking.com/hotel/br/condominio-maranduba-ville-ii.pt-br.html?aid=304142&label=gen173nr-10CAQoggJCDnNlYXJjaF91YmF0dWJhSC1YBGggiAEBmAEzuAEXyAEM2AED6AEB-AEBiAIBqAIBuAKX0cfJBsACAdICJDNlYWM4YjYzLTc1OGEtNDNjNC05M2ZlLWQ3ZDBlODZhNTFkMtgCAeACAQ&ucfs=1&arphpl=1&checkin=2025-12-04&checkout=2025-12-05&group_adults=2&req_adults=2&no_rooms=1&group_children=0&req_children=0&hpos=15&hapos=15&sr_order=price&srpvid=d7078ccb9c3d050f&srepoch=1764878493&all_sr_blocks=1025943312_405451811_0_0_0&highlighted_blocks=1025943312_405451811_0_0_0&matching_block_id=1025943312_405451811_0_0_0&sr_pri_blocks=1025943312_405451811_0_0_0__13000&from=searchresults",
     "image": "https://cf.bstatic.com/xdata/images/hotel/square240/598675848.webp?k=4815d6e54ab626fc1191d9cc211e0f914eb4f0d31e3f229fb490777ecae91417&o="
   },
   {
     "source": "Booking",
     "title": "Pousada Ibiza - Lázaro Ubatuba",
-    "price": "R$ 133",
-    "link": "https://www.booking.com/hotel/br/pousada-ibiza-lazaro-ubatuba.pt-br.html?aid=304142&label=gen173nr-10CAQoggJCDnNlYXJjaF91YmF0dWJhSC1YBGggiAEBmAEzuAEXyAEM2AED6AEB-AEBiAIBqAIBuALBpMfJBsACAdICJGZjM2YxZGIzLTZhOTgtNDI0My1iMjlmLTlmNDYwZjExNjJkZtgCAeACAQ&ucfs=1&arphpl=1&checkin=2025-12-04&checkout=2025-12-05&group_adults=2&req_adults=2&no_rooms=1&group_children=0&req_children=0&hpos=19&hapos=19&sr_order=price&srpvid=38a481a054b60536&srepoch=1764872779&all_sr_blocks=1507697101_424397886_2_1_0&highlighted_blocks=1507697101_424397886_2_1_0&matching_block_id=1507697101_424397886_2_1_0&sr_pri_blocks=1507697101_424397886_2_1_0__13260&from=searchresults",
+    "price": "R$ 132",
+    "link": "https://www.booking.com/hotel/br/pousada-ibiza-lazaro-ubatuba.pt-br.html?aid=304142&label=gen173nr-10CAQoggJCDnNlYXJjaF91YmF0dWJhSC1YBGggiAEBmAEzuAEXyAEM2AED6AEB-AEBiAIBqAIBuAKX0cfJBsACAdICJDNlYWM4YjYzLTc1OGEtNDNjNC05M2ZlLWQ3ZDBlODZhNTFkMtgCAeACAQ&ucfs=1&arphpl=1&checkin=2025-12-04&checkout=2025-12-05&group_adults=2&req_adults=2&no_rooms=1&group_children=0&req_children=0&hpos=16&hapos=16&sr_order=price&srpvid=d7078ccb9c3d050f&srepoch=1764878493&all_sr_blocks=1507697102_424397886_2_1_0&highlighted_blocks=1507697102_424397886_2_1_0&matching_block_id=1507697102_424397886_2_1_0&sr_pri_blocks=1507697102_424397886_2_1_0__13150&from=searchresults",
     "image": "https://cf.bstatic.com/xdata/images/hotel/square240/760782387.webp?k=d3c8e2150ee91fed3a4b570a0aef514928893b240b87869da9c480f8bbf34aa7&o="
   },
   {
     "source": "Booking",
     "title": "Hostel Trópico de Capricórnio - Tenório",
     "price": "R$ 135",
-    "link": "https://www.booking.com/hotel/br/hostel-tropico-de-capricornio-vermelha-do-centro.pt-br.html?aid=304142&label=gen173nr-10CAQoggJCDnNlYXJjaF91YmF0dWJhSC1YBGggiAEBmAEzuAEXyAEM2AED6AEB-AEBiAIBqAIBuALBpMfJBsACAdICJGZjM2YxZGIzLTZhOTgtNDI0My1iMjlmLTlmNDYwZjExNjJkZtgCAeACAQ&ucfs=1&arphpl=1&checkin=2025-12-04&checkout=2025-12-05&group_adults=2&req_adults=2&no_rooms=1&group_children=0&req_children=0&hpos=20&hapos=20&sr_order=price&srpvid=38a481a054b60536&srepoch=1764872779&all_sr_blocks=673121303_340085294_2_0_0&highlighted_blocks=673121303_340085294_2_0_0&matching_block_id=673121303_340085294_2_0_0&sr_pri_blocks=673121303_340085294_2_0_0__13500&from=searchresults",
+    "link": "https://www.booking.com/hotel/br/hostel-tropico-de-capricornio-vermelha-do-centro.pt-br.html?aid=304142&label=gen173nr-10CAQoggJCDnNlYXJjaF91YmF0dWJhSC1YBGggiAEBmAEzuAEXyAEM2AED6AEB-AEBiAIBqAIBuAKX0cfJBsACAdICJDNlYWM4YjYzLTc1OGEtNDNjNC05M2ZlLWQ3ZDBlODZhNTFkMtgCAeACAQ&ucfs=1&arphpl=1&checkin=2025-12-04&checkout=2025-12-05&group_adults=2&req_adults=2&no_rooms=1&group_children=0&req_children=0&hpos=17&hapos=17&sr_order=price&srpvid=d7078ccb9c3d050f&srepoch=1764878493&all_sr_blocks=673121303_340085294_2_0_0&highlighted_blocks=673121303_340085294_2_0_0&matching_block_id=673121303_340085294_2_0_0&sr_pri_blocks=673121303_340085294_2_0_0__13500&from=searchresults",
     "image": "https://cf.bstatic.com/xdata/images/hotel/square240/774509061.webp?k=da582cbf15252add9b391d17555d668dad18da1effa6ff1343ff4bb313d56423&o="
+  },
+  {
+    "source": "Booking",
+    "title": "Suítes Praia das Toninhas",
+    "price": "R$ 135",
+    "link": "https://www.booking.com/hotel/br/suites-praia-das-toninhas.pt-br.html?aid=304142&label=gen173nr-10CAQoggJCDnNlYXJjaF91YmF0dWJhSC1YBGggiAEBmAEzuAEXyAEM2AED6AEB-AEBiAIBqAIBuAKX0cfJBsACAdICJDNlYWM4YjYzLTc1OGEtNDNjNC05M2ZlLWQ3ZDBlODZhNTFkMtgCAeACAQ&ucfs=1&arphpl=1&checkin=2025-12-04&checkout=2025-12-05&group_adults=2&req_adults=2&no_rooms=1&group_children=0&req_children=0&hpos=18&hapos=18&sr_order=price&srpvid=d7078ccb9c3d050f&srepoch=1764878493&all_sr_blocks=238655401_425360233_2_0_0&highlighted_blocks=238655401_425360233_2_0_0&matching_block_id=238655401_425360233_2_0_0&sr_pri_blocks=238655401_425360233_2_0_0__13500&from=searchresults",
+    "image": "https://cf.bstatic.com/xdata/images/hotel/square240/709611771.webp?k=0837e645813da7c49885cbb144236f5aff689d9fd4b11663eef04691a1743c5d&o="
+  },
+  {
+    "source": "Booking",
+    "title": "Aldeia Itamambuca Chalé Camping Ubatuba",
+    "price": "R$ 139",
+    "link": "https://www.booking.com/hotel/br/chale-camping-ubatuba.pt-br.html?aid=304142&label=gen173nr-10CAQoggJCDnNlYXJjaF91YmF0dWJhSC1YBGggiAEBmAEzuAEXyAEM2AED6AEB-AEBiAIBqAIBuAKX0cfJBsACAdICJDNlYWM4YjYzLTc1OGEtNDNjNC05M2ZlLWQ3ZDBlODZhNTFkMtgCAeACAQ&ucfs=1&arphpl=1&checkin=2025-12-04&checkout=2025-12-05&group_adults=2&req_adults=2&no_rooms=1&group_children=0&req_children=0&hpos=19&hapos=19&sr_order=price&srpvid=d7078ccb9c3d050f&srepoch=1764878493&all_sr_blocks=136344002_335375797_2_0_0&highlighted_blocks=136344002_335375797_2_0_0&matching_block_id=136344002_335375797_2_0_0&sr_pri_blocks=136344002_335375797_2_0_0__13900&from=searchresults",
+    "image": "https://cf.bstatic.com/xdata/images/hotel/square240/49622455.webp?k=8ea69777931124be33555713e6bf0daf8e18df6cf8971a80623759c5e14bd006&o="
+  },
+  {
+    "source": "Booking",
+    "title": "Cantinho do descanso ll na praia grande Ubatuba",
+    "price": "R$ 141",
+    "link": "https://www.booking.com/hotel/br/cantinho-do-descanso-ii.pt-br.html?aid=304142&label=gen173nr-10CAQoggJCDnNlYXJjaF91YmF0dWJhSC1YBGggiAEBmAEzuAEXyAEM2AED6AEB-AEBiAIBqAIBuAKX0cfJBsACAdICJDNlYWM4YjYzLTc1OGEtNDNjNC05M2ZlLWQ3ZDBlODZhNTFkMtgCAeACAQ&ucfs=1&arphpl=1&checkin=2025-12-04&checkout=2025-12-05&group_adults=2&req_adults=2&no_rooms=1&group_children=0&req_children=0&hpos=20&hapos=20&sr_order=price&srpvid=d7078ccb9c3d050f&srepoch=1764878493&all_sr_blocks=789995401_399710257_2_0_0&highlighted_blocks=789995401_399710257_2_0_0&matching_block_id=789995401_399710257_2_0_0&sr_pri_blocks=789995401_399710257_2_0_0__14100&from=searchresults",
+    "image": "https://cf.bstatic.com/xdata/images/hotel/square240/501405132.webp?k=c8b7839149a6b561c706b9fb3f714478230e07d1d1c030f17725e49e4ae1c382&o="
+  },
+  {
+    "source": "Airbnb",
+    "title": "Apartamento ⋅ Ubatuba",
+    "price": "R$146",
+    "link": "https://www.airbnb.com.br/rooms/1509395790521886799?check_in=2025-12-04&check_out=2025-12-05&search_mode=regular_search&source_impression_id=p3_1764878491_P3hKDymOfh11OAxw&previous_page_section_name=1000&federated_search_id=bb369bc3-ba40-4d2d-80ad-5022314bceb7",
+    "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1509395790521886799/original/226356bd-4bf9-4f29-bf3c-e939a359fdbc.jpeg?im_w=720"
+  },
+  {
+    "source": "Airbnb",
+    "title": "Apartamento ⋅ Ubatuba",
+    "price": "R$149",
+    "link": "https://www.airbnb.com.br/rooms/1456510313682560269?check_in=2025-12-04&check_out=2025-12-05&search_mode=regular_search&source_impression_id=p3_1764878492_P351Iub61ttC_Hyw&previous_page_section_name=1000&federated_search_id=bb369bc3-ba40-4d2d-80ad-5022314bceb7",
+    "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1456510313682560269/original/827903bb-0c47-4afa-bdf7-d4625ae8445a.jpeg?im_w=720"
+  },
+  {
+    "source": "Airbnb",
+    "title": "Apartamento ⋅ Ubatuba",
+    "price": "R$160",
+    "link": "https://www.airbnb.com.br/rooms/1456609221831161547?check_in=2025-12-04&check_out=2025-12-05&search_mode=regular_search&source_impression_id=p3_1764878492_P3VX98VqJabY5sKb&previous_page_section_name=1000&federated_search_id=bb369bc3-ba40-4d2d-80ad-5022314bceb7",
+    "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1456609221831161547/original/79a15416-b9cb-4477-970b-15b14dff4b4c.jpeg?im_w=720"
+  },
+  {
+    "source": "Airbnb",
+    "title": "Quarto · Ubatuba",
+    "price": "R$166",
+    "link": "https://www.airbnb.com.br/rooms/27575250?check_in=2025-12-04&check_out=2025-12-05&search_mode=regular_search&category_tag=Tag%3A8678&photo_id=1490265397&source_impression_id=p3_1764878492_P3OwUKweeT5WaVTS&previous_page_section_name=1000&federated_search_id=bb369bc3-ba40-4d2d-80ad-5022314bceb7",
+    "image": "https://a0.muscache.com/im/pictures/9c716ef0-1d0c-449a-b515-2de8b6593a17.jpg?im_w=720"
+  },
+  {
+    "source": "Airbnb",
+    "title": "Quarto · Ubatuba",
+    "price": "R$177",
+    "link": "https://www.airbnb.com.br/rooms/1303808034824599615?check_in=2025-12-04&check_out=2025-12-05&search_mode=regular_search&category_tag=Tag%3A8678&photo_id=2041893318&source_impression_id=p3_1764878492_P3OAdy4UG2lTmvr9&previous_page_section_name=1000&federated_search_id=bb369bc3-ba40-4d2d-80ad-5022314bceb7",
+    "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1273008167198047335/original/3d560d59-0527-4e35-b3c6-c4fe9ad7a55f.jpeg?im_w=720"
+  },
+  {
+    "source": "Airbnb",
+    "title": "Apartamento ⋅ Ubatuba",
+    "price": "R$194",
+    "link": "https://www.airbnb.com.br/rooms/1456705528254063250?check_in=2025-12-04&check_out=2025-12-05&search_mode=regular_search&source_impression_id=p3_1764878492_P3QNwH80CIaZbH73&previous_page_section_name=1000&federated_search_id=bb369bc3-ba40-4d2d-80ad-5022314bceb7",
+    "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1456705528254063250/original/054877a6-7475-4ac1-9f06-c169afcfe404.jpeg?im_w=720"
+  },
+  {
+    "source": "Airbnb",
+    "title": "Casa ⋅ Ubatuba",
+    "price": "R$236",
+    "link": "https://www.airbnb.com.br/rooms/811746949453582986?check_in=2025-12-04&check_out=2025-12-05&search_mode=regular_search&source_impression_id=p3_1764878492_P3FSO8JEhHRmQKZq&previous_page_section_name=1000&federated_search_id=bb369bc3-ba40-4d2d-80ad-5022314bceb7",
+    "image": "https://a0.muscache.com/im/pictures/e09da0bc-3091-4803-a5c7-07085136c966.jpg?im_w=720"
+  },
+  {
+    "source": "Airbnb",
+    "title": "Apartamento ⋅ Ubatuba",
+    "price": "R$251",
+    "link": "https://www.airbnb.com.br/rooms/1332139574522567144?check_in=2025-12-04&check_out=2025-12-05&search_mode=regular_search&source_impression_id=p3_1764878492_P3ufmYbMtfgl-rvE&previous_page_section_name=1000&federated_search_id=bb369bc3-ba40-4d2d-80ad-5022314bceb7",
+    "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1293777934175094164/original/f3bf8e60-3ae5-4cd6-9c1a-c1b4a1db836d.jpeg?im_w=720"
+  },
+  {
+    "source": "Airbnb",
+    "title": "Apartamento ⋅ Ubatuba",
+    "price": "R$270",
+    "link": "https://www.airbnb.com.br/rooms/1528603828647539145?check_in=2025-12-04&check_out=2025-12-05&search_mode=regular_search&source_impression_id=p3_1764878492_P3lQJgAvAdrpoV1C&previous_page_section_name=1000&federated_search_id=bb369bc3-ba40-4d2d-80ad-5022314bceb7",
+    "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1528603828647539145/original/150471ef-e8d8-47ee-ab5c-33302b818673.jpeg?im_w=720"
+  },
+  {
+    "source": "Airbnb",
+    "title": "Apartamento ⋅ Ubatuba",
+    "price": "R$280",
+    "link": "https://www.airbnb.com.br/rooms/1075667044732577593?check_in=2025-12-04&check_out=2025-12-05&search_mode=regular_search&source_impression_id=p3_1764878492_P3Bo7YEROv6kTaz6&previous_page_section_name=1000&federated_search_id=bb369bc3-ba40-4d2d-80ad-5022314bceb7",
+    "image": "https://a0.muscache.com/im/pictures/prohost-api/Hosting-1075667044732577593/original/f66a4b6c-d3b0-48ac-9704-be111a21563a.jpeg?im_w=720"
+  },
+  {
+    "source": "Airbnb",
+    "title": "Apartamento ⋅ Praia Grande",
+    "price": "R$290",
+    "link": "https://www.airbnb.com.br/rooms/49968116?check_in=2025-12-04&check_out=2025-12-05&search_mode=regular_search&source_impression_id=p3_1764878492_P3mj8AmmTHLlnYNS&previous_page_section_name=1000&federated_search_id=bb369bc3-ba40-4d2d-80ad-5022314bceb7",
+    "image": "https://a0.muscache.com/im/pictures/cf85b4a8-94c6-477d-952d-799744764b14.jpg?im_w=720"
+  },
+  {
+    "source": "Airbnb",
+    "title": "Apartamento ⋅ Ubatuba",
+    "price": "R$372",
+    "link": "https://www.airbnb.com.br/rooms/1401436498565180455?check_in=2025-12-04&check_out=2025-12-05&search_mode=regular_search&source_impression_id=p3_1764878492_P3VNiemX4nugFJZ4&previous_page_section_name=1000&federated_search_id=bb369bc3-ba40-4d2d-80ad-5022314bceb7",
+    "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1401436498565180455/original/89678903-539b-4998-a419-207282dc0309.jpeg?im_w=720"
+  },
+  {
+    "source": "Airbnb",
+    "title": "Pousada · Ubatuba",
+    "price": "R$465",
+    "link": "https://www.airbnb.com.br/rooms/1020372770574692601?check_in=2025-12-04&check_out=2025-12-05&search_mode=regular_search&photo_id=2347867993&source_impression_id=p3_1764878492_P3e2a_9P07ay5HbN&previous_page_section_name=1000&federated_search_id=bb369bc3-ba40-4d2d-80ad-5022314bceb7",
+    "image": "https://a0.muscache.com/im/pictures/BnbProperty/BnbProperty-1516536547547722842/original/d90e9923-33c0-4dc0-9c0e-30ef66a87f35.jpeg?im_w=720"
   }
 ]
