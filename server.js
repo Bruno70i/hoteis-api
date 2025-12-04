@@ -4,9 +4,14 @@ require('./src/cron'); // Inicia o agendador
 const fs = require('fs');
 const path = require('path');
 const app = express();
-const PORT = 4000;
+const PORT = process.env.PORT || 4000;
 
 app.use(cors()); // Habilita CORS para todas as rotas
+
+// Health Check para o Railway
+app.get('/', (req, res) => {
+    res.send('API Scraper Online');
+});
 
 app.use(express.static('public'));
 app.use(express.json());

@@ -16,6 +16,8 @@ async function scrapeAirbnb(destination) {
         args: [
             '--no-sandbox',
             '--disable-setuid-sandbox',
+            '--disable-dev-shm-usage',
+            '--single-process',
             '--window-size=1920,1080'
         ]
     });

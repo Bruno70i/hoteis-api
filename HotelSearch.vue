@@ -84,7 +84,7 @@ const searchHotels = async () => {
   hasSearched.value = true;
 
   try {
-    const response = await fetch('http://localhost:4000/api/search', {
+    const response = await fetch('https://web-production-eaf2e.up.railway.app/', {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
