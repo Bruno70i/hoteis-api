@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard de Hospedagem</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom scrollbar for better aesthetics */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #1e293b;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #475569;
+            border-radius: 4px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: #64748b;
+        }
+    </style>
+</head>
+
+<body class="bg-slate-900 text-slate-100 min-h-screen font-sans">
+
+    <!-- Navbar -->
+    <nav class="bg-slate-800/50 backdrop-blur-md border-b border-slate-700 sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-4 flex flex-col md:flex-row justify-between items-center gap-4">
+            <div class="flex items-center gap-2">
+                <svg class="w-8 h-8 text-cyan-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6">
+                    </path>
+                </svg>
+                <h1 class="text-xl font-bold bg-gradient-to-r from-cyan-400 to-blue-500 bg-clip-text text-transparent">
+                    HoteisMonitor
+                </h1>
+            </div>
+
+            <!-- City Selector -->
+            <div class="flex items-center gap-2 w-full md:w-auto">
+                <select id="city-selector"
+                    class="bg-slate-700 text-slate-200 border border-slate-600 rounded-lg px-4 py-2 focus:outline-none focus:border-cyan-500 w-full md:w-64">
+                    <option value="" disabled selected>Selecione uma cidade</option>
+                    <option value="Guaruja">Guarujá</option>
+                    <option value="Santos">Santos</option>
+                    <option value="São Vicente">São Vicente</option>
+                    <option value="Praia Grande">Praia Grande</option>
+                    <option value="Bertioga">Bertioga</option>
+                    <option value="Ubatuba">Ubatuba</option>
+                    <option value="São Paulo">São Paulo</option>
+                </select>
+                <button id="search-btn"
+                    class="bg-cyan-600 hover:bg-cyan-500 text-white px-6 py-2 rounded-lg font-medium transition-colors disabled:opacity-50 disabled:cursor-not-allowed flex items-center gap-2 whitespace-nowrap">
+                    <span id="btn-text">Buscar Ofertas</span>
+                    <svg id="btn-spinner" class="animate-spin h-4 w-4 text-white hidden"
+                        xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                        <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4">
+                        </circle>
+                        <path class="opacity-75" fill="currentColor"
+                            d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z">
+                        </path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-4 py-8">
+
+        <!-- Header Section -->
+        <div class="mb-8 text-center">
+            <h2 class="text-3xl font-bold mb-2">Melhores Ofertas do Dia</h2>
+            <p class="text-slate-400">Monitoramento em tempo real (Hoje -> Amanhã)</p>
+        </div>
+
+        <!-- Loading State -->
+        <div id="loading" class="flex flex-col justify-center items-center py-20 hidden">
+            <div class="animate-spin rounded-full h-12 w-12 border-t-2 border-b-2 border-cyan-500 mb-4"></div>
+            <p class="text-slate-400 animate-pulse">Buscando ofertas em tempo real... Isso pode levar alguns segundos.
+            </p>
+        </div>
+
+        <!-- Grid Container -->
+        <div id="results-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 hidden">
+            <!-- Cards will be injected here -->
+        </div>
+
+        <!-- Empty State -->
+        <div id="empty-state" class="text-center py-20">
+            <p class="text-slate-400 text-lg">Selecione uma cidade e clique em buscar para ver as ofertas.</p>
+        </div>
+
+    </main>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const citySelector = document.getElementById('city-selector');
+            const searchBtn = document.getElementById('search-btn');
+            const btnText = document.getElementById('btn-text');
+            const btnSpinner = document.getElementById('btn-spinner');
+            const grid = document.getElementById('results-grid');
+            const loading = document.getElementById('loading');
+            const emptyState = document.getElementById('empty-state');
+
+            // Load initial data if available (optional, currently disabled to force search)
+            // fetch('/api/data')... 
+
+            searchBtn.addEventListener('click', async () => {
+                const city = citySelector.value;
+                if (!city) {
+                    alert('Por favor, selecione uma cidade.');
+                    return;
+                }
+
+                // UI Loading State
+                setLoading(true);
+                grid.classList.add('hidden');
+                emptyState.classList.add('hidden');
+
+                try {
+                    const response = await fetch('/api/search', {
+                        method: 'POST',
+                        headers: {
+                            'Content-Type': 'application/json'
+                        },
+                        body: JSON.stringify({ city })
+                    });
+
+                    const data = await response.json();
+
+                    if (!data || data.length === 0) {
+                        emptyState.innerHTML = '<p class="text-slate-400 text-lg">Nenhuma oferta encontrada para esta cidade.</p>';
+                        emptyState.classList.remove('hidden');
+                    } else {
+                        renderCards(data);
+                        grid.classList.remove('hidden');
+                    }
+
+                } catch (error) {
+                    console.error('Erro:', error);
+                    emptyState.innerHTML = '<p class="text-red-400">Erro ao buscar dados. Tente novamente.</p>';
+                    emptyState.classList.remove('hidden');
+                } finally {
+                    setLoading(false);
+                }
+            });
+
+            function setLoading(isLoading) {
+                if (isLoading) {
+                    searchBtn.disabled = true;
+                    btnText.textContent = 'Buscando...';
+                    btnSpinner.classList.remove('hidden');
+                    loading.classList.remove('hidden');
+                } else {
+                    searchBtn.disabled = false;
+                    btnText.textContent = 'Buscar Ofertas';
+                    btnSpinner.classList.add('hidden');
+                    loading.classList.add('hidden');
+                }
+            }
+
+            function renderCards(data) {
+                grid.innerHTML = '';
+                data.forEach(item => {
+                    const card = createCard(item);
+                    grid.innerHTML += card;
+                });
+            }
+
+            function createCard(item) {
+                // Determine badge color based on source
+                const isBooking = item.source.toLowerCase().includes('booking');
+                const badgeColor = isBooking ? 'bg-blue-500/20 text-blue-400 border-blue-500/30' : 'bg-rose-500/20 text-rose-400 border-rose-500/30';
+                const sourceIcon = isBooking ? 'Booking.com' : 'Airbnb';
+
+                // Image placeholder if missing or error
+                const imageUrl = item.image || 'https://placehold.co/600x400/1e293b/cbd5e1?text=Sem+Imagem';
+
+                return `
+                    <div class="bg-slate-800 rounded-xl overflow-hidden border border-slate-700 hover:border-cyan-500/50 transition-all duration-300 hover:shadow-lg hover:shadow-cyan-500/10 group flex flex-col h-full">
+                        
+                        <!-- Image Container -->
+                        <div class="relative h-48 overflow-hidden">
+                            <img 
+                                src="${imageUrl}" 
+                                alt="${item.title}" 
+                                class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                                onerror="this.src='https://placehold.co/600x400/1e293b/cbd5e1?text=Imagem+Indispon%C3%ADvel'"
+                            >
+                            <div class="absolute top-3 left-3">
+                                <span class="px-3 py-1 rounded-full text-xs font-semibold border backdrop-blur-md ${badgeColor}">
+                                    ${sourceIcon}
+                                </span>
+                            </div>
+                        </div>
+
+                        <!-- Content -->
+                        <div class="p-5 flex flex-col flex-grow">
+                            <h3 class="text-lg font-semibold text-slate-100 mb-2 line-clamp-2 leading-tight" title="${item.title}">
+                                ${item.title}
+                            </h3>
+                            
+                            <div class="mt-auto pt-4 flex items-end justify-between border-t border-slate-700/50">
+                                <div>
+                                    <p class="text-xs text-slate-400 mb-1">Preço por noite</p>
+                                    <p class="text-2xl font-bold text-cyan-400">${item.price}</p>
+                                </div>
+                                <a href="${item.link}" target="_blank" class="px-4 py-2 bg-slate-700 hover:bg-cyan-600 text-white text-sm font-medium rounded-lg transition-colors flex items-center gap-2">
+                                    Ver Oferta
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }
+        });
+    </script>
+</body>
+
+</html>
